@@ -1,6 +1,7 @@
 # Whitelist: ignore everything, track only what's listed
 /*
 !/.gitignore
+!/README.md
 !/starship.toml
 !/ghostty/
 !/zed/
