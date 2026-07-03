@@ -1,0 +1,140 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "auto_install_extensions": {
+    "bearded-icon-theme": true,
+    "biome": true,
+    "dockerfile": true,
+    "dracula": true,
+    "git-firefly": true,
+    "github-theme": true,
+    "html": true,
+    "log": true,
+    "one-dark-pro": true,
+    "proto": true,
+    "snazzy-light": true,
+    "toml": true
+  },
+  "cli_default_open_behavior": "new_window",
+  "terminal": {
+    "dock": "bottom",
+  },
+  "diff_view_style": "split",
+  "project_panel": {
+    "dock": "right",
+  },
+  "outline_panel": {
+    "dock": "right",
+  },
+  "collaboration_panel": {
+    "dock": "right",
+  },
+  "git_panel": {
+    "dock": "right",
+  },
+  "agent_ui_font_size": 16.0,
+  "agent_buffer_font_size": 15.0,
+  "agent_servers": {
+    "codex-acp": {
+      "default_config_options": {
+        "reasoning_effort": "low",
+        "model": "gpt-5.4-mini"
+      },
+      "favorite_config_option_values": {
+        "mode": ["full-access"],
+      },
+      "type": "registry",
+    },
+    "pi-acp": {
+      "type": "registry",
+    },
+    "opencode": {
+      "favorite_config_option_values": {
+        "model": [
+          "openrouter/deepseek/deepseek-v4-pro",
+          "openrouter/deepseek/deepseek-v4-flash",
+          "opencode-go/deepseek-v4-pro/high",
+          "opencode-go/deepseek-v4-flash/high",
+        ],
+      },
+      "type": "registry",
+    },
+    "claude-acp": {
+      "default_config_options": {
+        "model": "haiku",
+        "mode": "bypassPermissions",
+        "effort": "low"
+      },
+      "favorite_config_option_values": {
+        "mode": ["bypassPermissions"],
+      },
+      "type": "registry",
+    },
+  },
+  "agent": {
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "claude-haiku-4-5",
+      "enable_thinking": false,
+    },
+    "dock": "left",
+    "favorite_models": [],
+    "model_parameters": [],
+    // "default_model": {
+    //   "provider": "zed.dev",
+    //   "model": "claude-sonnet-4-5",
+    // },
+    "inline_assistant_model": {
+      "provider": "zed.dev",
+      "model": "claude-sonnet-4-6",
+      "enable_thinking": false,
+    },
+    "commit_message_model": {
+      "provider": "zed.dev",
+      "model": "claude-haiku-4-5",
+    },
+  },
+  "ui_font_family": ".ZedSans",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Bearded Icon Theme",
+    "dark": "Bearded Icon Theme",
+  },
+  "buffer_font_family": "DankMono Nerd Font",
+  "vim_mode": true,
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "Snazzy Light",
+    "dark": "Dracula",
+  },
+  "buffer_font_fallbacks": ["JetBrainsMono Nerd Font Mono"],
+  "theme_overrides": {
+    "Snazzy Light": {
+      "status_bar.background": "#ffffff",
+      "hint.background": "#ffffff",
+      "hint.border": "#09a1ed",
+      "element.selection_background": "#09a1ed22",
+    },
+  },
+  "relative_line_numbers": "enabled",
+  "lsp": {
+    "vtsls": {
+      "initialization_options": {
+        "typescript": {
+          "tsdk": "node_modules/typescript/lib",
+        },
+        "vtsls": {
+          "autoUseWorkspaceTsdk": true,
+        },
+      },
+    },
+  },
+}

@@ -1,0 +1,10 @@
+# Whitelist: ignore everything, track only what's listed
+/*
+!/.gitignore
+!/starship.toml
+!/ghostty/
+!/zed/
+zed/*
+!/zed/settings.json
+!/zed/keymap.json
+!/zed/themes/
