@@ -19,10 +19,11 @@
     "one-dark-pro": true,
     "proto": true,
     "snazzy-light": true,
-    "toml": true
+    "toml": true,
   },
   "cli_default_open_behavior": "new_window",
   "terminal": {
+    "bell": "system",
     "dock": "bottom",
   },
   "diff_view_style": "split",
@@ -44,7 +45,7 @@
     "codex-acp": {
       "default_config_options": {
         "reasoning_effort": "low",
-        "model": "gpt-5.4-mini"
+        "model": "gpt-5.4-mini",
       },
       "favorite_config_option_values": {
         "mode": ["full-access"],
@@ -69,7 +70,7 @@
       "default_config_options": {
         "model": "haiku",
         "mode": "bypassPermissions",
-        "effort": "low"
+        "effort": "low",
       },
       "favorite_config_option_values": {
         "mode": ["bypassPermissions"],
@@ -117,6 +118,10 @@
   },
   "buffer_font_fallbacks": ["JetBrainsMono Nerd Font Mono"],
   "theme_overrides": {
+    "Dracula": {
+      "terminal.background": "#1f212a",
+      "terminal.foreground": "#9ba0ab",
+    },
     "Snazzy Light": {
       "status_bar.background": "#ffffff",
       "hint.background": "#ffffff",
